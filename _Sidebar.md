@@ -1,0 +1,35 @@
+## 1 pamoka
+[Įžanga](https://github.com/DonatasNoreika/python1lygis/wiki/%C4%AE%C5%BEanga)
+
+[Kintamieji, if sąlyga](https://github.com/DonatasNoreika/python1lygis/wiki/Kintamieji,-if-s%C4%85lyga)
+
+## 2 pamoka
+[Masyvai, ciklai](https://github.com/DonatasNoreika/python1lygis/wiki/Masyvai,-ciklai)
+
+## 3 pamoka
+[Boolean, data, laikas, išimtys](https://github.com/DonatasNoreika/python1lygis/wiki/Boolean,-data,-laikas,-i%C5%A1imtys)
+
+## 4 pamoka
+[Funkcijos](https://github.com/DonatasNoreika/python1lygis/wiki/Funkcijos)
+
+## 5 pamoka
+[Objektinis programavimas (I dalis)](https://github.com/DonatasNoreika/python1lygis/wiki/Objektinis-programavimas-(I-dalis),-klas%C4%97s)
+
+## 6 pamoka
+[Objektinis programavimas (II dalis)](https://github.com/DonatasNoreika/python1lygis/wiki/Objektinis-programavimas-(II-dalis),-paveld%C4%97jimas)
+
+[Property, setter metodai](https://github.com/DonatasNoreika/python1lygis/blob/master/GetSet%20metodai.pdf)
+
+## 7 pamoka
+[Darbas su katalogais ir failais](https://github.com/DonatasNoreika/python1lygis/wiki/Darbas-su-katalogais-ir-failais)
+
+## 8 pamoka
+[Triukai su sąrašais](https://github.com/DonatasNoreika/python1lygis/wiki/Triukai-su-s%C4%85ra%C5%A1ais)
+
+## 9 pamoka
+[Grafinės sąsajos (GUI) kūrimas](https://github.com/DonatasNoreika/python1lygis/wiki/Grafin%C4%97s-s%C4%85sajos-(GUI)-k%C5%ABrimas)
+
+## 10 pamoka
+TARPINIS TESTAS
+
+[Projektų kūrimas, modulių importavimas](https://github.com/DonatasNoreika/python1lygis/wiki/Projekto-k%C5%ABrimas,-moduli%C5%B3-import)
