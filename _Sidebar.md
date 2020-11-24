@@ -34,4 +34,4 @@
 ## 10 pamoka
 TESTAS
 
-[Projektų kūrimas, modulių importavimas](https://github.com/DonatasNoreika/python1lygis/wiki/Projekto-k%C5%ABrimas,-moduli%C5%B3-import)
+[Virtualios aplinkos, paleidžiamieji failai](https://github.com/DonatasNoreika/python1lygis/wiki/Virtualios-aplinkos,-paleid%C5%BEiamieji-failai)
