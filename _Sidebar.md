@@ -11,6 +11,7 @@
 
 ## 4 pamoka
 [Funkcijos](https://github.com/DonatasNoreika/python1lygis/wiki/Funkcijos)
+
 [Triukai su sąrašais](https://github.com/DonatasNoreika/python1lygis/wiki/Triukai-su-s%C4%85ra%C5%A1ais)
 
 ## 5 pamoka
