@@ -32,7 +32,7 @@
 [WEB vartotojo sąsajos kūrimas (su Flask)](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask-(%C4%AF%C5%BEanga))
 
 ## 10 pamoka
-TESTAS
+ATSISKAITYMAS
 
 [Versijų valdymo sistemos (GIT)](https://github.com/DonatasNoreika/python1lygis/wiki/Versij%C5%B3-valdymo-sistemos-(GIT))
 
