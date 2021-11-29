@@ -18,8 +18,7 @@
 ## 6 pamoka
 [Objektinis programavimas (I dalis)](https://github.com/DonatasNoreika/python1lygis/wiki/Objektinis-programavimas-(I-dalis),-klas%C4%97s)
 
-
-kurso atsiskaitymo užduotis
+[Kurso atsiskaitymo užduotis](https://github.com/DonatasNoreika/python_101_izanga/wiki/101-Python-%C4%AF%C5%BEangos-kurso-atsiskaitymo-u%C5%BEduotis)
 
 ## 7 pamoka
 [Objektinis programavimas (II dalis)](https://github.com/DonatasNoreika/python1lygis/wiki/Objektinis-programavimas-(II-dalis),-paveld%C4%97jimas)
