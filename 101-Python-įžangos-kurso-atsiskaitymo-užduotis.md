@@ -5,3 +5,5 @@ Padaryti kryžiukų-nuliukų žaidimą (Tic Tac Toe) ir pristatyti jį visiems p
 * Programa turi fiksuoti laimėjimą ir žaidimo gale pranešti, kas laimėjo.
 * Papildomas funkcionalumas (grafinis interfeisas, žaidimas prieš kompiuterį) nebus papildomai vertinamas, bet aišku gerai, jei padarysite ir pasidalinsite.
 * Įvertinimas bus maksimalus, jei žaidimas pilnai veiks, kodas bus logiškas ir tvarkingas. Bet pristatykite programą ir jei nepabaigsite iki galo.
+
+![Galimas žaidimo UI](https://github.com/DonatasNoreika/python_101_izanga/blob/main/kryziukai_nuliukai.jpg)
