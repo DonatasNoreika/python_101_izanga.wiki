@@ -1,4 +1,4 @@
-Padaryti kryžiukų-nuliukų žaidimą ir pristatyti jį visiems paskutinę dviejų Python savaičių dieną.
+Padaryti kryžiukų-nuliukų žaidimą ir pristatyti jį visiems paskutinę šių dviejų Python savaičių dieną.
 
 * Žaidimas turi leisti dviem žaidėjams (X ir O) žaisti vienam prieš kitą.
 * Viskas vyksta per Python konsolę, daryti grafinės aplinkos nereikia (nebent norite).
